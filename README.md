@@ -282,11 +282,7 @@ Main AI query endpoint.
 
 ### Response
 
-```json
-{
-  "response": "AI generated business insights..."
-}
-```
+Mentioned in the screenshots
 
 ---
 
@@ -389,9 +385,3 @@ Add screenshots here:
 # Author
 
 Abhishek Kumar
-
----
-
-# License
-
-This project was built for educational and assessment purposes.
